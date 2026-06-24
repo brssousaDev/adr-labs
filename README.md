@@ -13,18 +13,12 @@ O objetivo é desenvolver o hábito de documentar decisões técnicas de forma c
 
 .
 
-├── Docs
-
-│   └── Adr
-
-│       ├── ADR-001.md
-
-│       ├── ADR-002.md
-
-│       └── ...
-
-└── Template
-
+    ├── Docs    
+    │   └── Adr
+    │       ├── ADR-001.md
+    │       ├── ADR-002.md
+    │       └── ...
+    └── Template
     └── modelo\_001.md
 
 ## **Modelo Utilizado**
